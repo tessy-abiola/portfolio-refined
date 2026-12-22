@@ -2,7 +2,7 @@
 
 import "../styles/hero.css";
 
-const STACK_TAGS = ["React", "JavaScript", "Tailwind CSS", "Framer Motion", "Node.js"];
+const STACK_TAGS = ["React.js", "Next.js", "Node.js", "JavaScript", "REST APIs"];
 
 export default function Hero() {
   const scrollToProjects = () =>
@@ -37,8 +37,8 @@ export default function Hero() {
             <p className="hero-subtitle">
               Focused on building{" "}
               <strong>modern, responsive, and high-performance</strong> web
-              applications using React. Currently expanding into fullstack
-              development with Node.js and Express.
+              applications with React.js, Next.js and JavaScript, connected
+              to real data through REST APIs.
             </p>
 
             {/* CTAs */}

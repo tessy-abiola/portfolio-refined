@@ -12,7 +12,7 @@ const CARDS = [
     category: "Core",
     title: "Frontend",
     accent: "linear-gradient(90deg, #6366f1, #8b5cf6)",
-    tags: ["React", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS"],
+    tags: ["React.js", "Next.js", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS"],
     stats: [
       { value: "3+",  label: "Year" },
       { value: "10+", label: "Projects" },
@@ -35,17 +35,16 @@ const CARDS = [
     category: "Workflow",
     title: "Tools",
     accent: "linear-gradient(90deg, #0ea5e9, #06b6d4)",
-    tags: ["Git", "GitHub", "VS Code"],
+    tags: ["Git", "GitHub", "Vite", "Docker", "VS Code"],
   },
   {
-    id: "backend",
+    id: "integration",
     size: "wide",        // spans 2 columns
     icon: "↗",
-    category: "Learning",
-    title: "Backend",
+    category: "Integration",
+    title: "APIs and Integration",
     accent: "linear-gradient(90deg, #f59e0b, #f97316)",
-    tags: ["Node.js", "Express.js"],
-    learning: true,
+    tags: ["Node.js", "REST APIs", "WebSockets"],
   },
 ];
 
@@ -97,11 +96,6 @@ function SkillCard({ card, delay = 0 }) {
           {card.icon}
         </div>
       </div>
-
-      {/* Learning badge */}
-      {card.learning && (
-        <span className="skills-learning-badge">Currently learning</span>
-      )}
 
       {/* Skill tags */}
       <div className="skills-tags">
