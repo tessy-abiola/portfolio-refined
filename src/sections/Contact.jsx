@@ -35,8 +35,8 @@ const DETAILS = [
 /* ── Socials ── */
 const SOCIALS = [
   { label: "GitHub",    href: "https://github.com/tessy-abiola" },
-  { label: "LinkedIn",  href: "https://www.linkedin.com/in/testimony-abiola-187799380" },
-  { label: "Instagram", href: "https://www.instagram.com/tessy_abiola?igsh=MWJwMm01MzJ5Ym1sZg==" },
+  { label: "LinkedIn",  href: "https://linkedin.com/in/testimony-web-development-specialist" },
+  { label: "Instagram", href: "https://www.instagram.com/testimony_abiola" },
 ];
 
 /* ─── Component ─────────────────────────────────────────────── */
