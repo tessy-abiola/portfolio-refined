@@ -13,8 +13,8 @@ const PROJECTS = [
     tags: ["React", "Vite", "CSS3", "Framer Motion"],
     accentColor: "#6366f1",
     image: "/images/portfolio UI.png",
-    live: "https://deluxe-cobbler-d8ce8d.netlify.app/",
-    github: "https://github.com/tessy-abiola/MyPortfolio.git",
+    live: "https://testimony-abiola.netlify.app/",
+    github: "https://github.com/tessy-abiola/portfolio-refined",
   },
   {
     id: "02",
