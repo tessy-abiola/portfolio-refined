@@ -109,7 +109,7 @@ export default function Navbar() {
             aria-label="Navigate to contact section"
           >
             <span className="nav-cta-dot" aria-hidden="true" />
-            Hire me
+            Work with me
           </button>
 
           <button
@@ -157,7 +157,7 @@ export default function Navbar() {
             }
           >
             <span className="nav-cta-dot" aria-hidden="true" />
-            Hire me
+            Work with me
           </button>
         </div>
       )}
