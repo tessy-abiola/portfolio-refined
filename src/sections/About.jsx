@@ -22,8 +22,8 @@ const PHILOSOPHY_CARDS = [
   },
   {
     icon: "↗",
-    title: "Always learning",
-    desc: "Expanding into fullstack with Node.js and Express.",
+    title: "Business focused",
+    desc: "Interfaces built around real workflows and real users.",
   },
 ];
 
@@ -32,23 +32,24 @@ const PARAGRAPHS = [
   {
     text: (
       <>
-        I am a frontend developer focused on building{" "}
-        <strong>modern, responsive, and high-performance</strong> web applications
-        with React and contemporary UI technologies.
+        I am a frontend developer with 3+ years of hands-on experience
+        building <strong>modern, responsive web applications</strong> with
+        React.js, Next.js and JavaScript, connected to real data through
+        REST APIs.
       </>
     ),
     featured: true,
   },
   {
-    text: "I solve real user problems by creating clean, intuitive, and accessible interfaces that improve usability and overall user experience.",
+    text: "I build interfaces for B2B platforms, partner portals, dashboards and booking and transaction workflows, where clear steps and clean feedback matter as much as how the page looks.",
     featured: false,
   },
   {
-    text: "My approach is centered on simplicity, performance, and scalability, ensuring every product is visually refined and works seamlessly across all devices.",
+    text: "My approach is simplicity first, with reusable components, clean frontend architecture, performance and accessibility, so every product works well on every device and stays easy to grow.",
     featured: false,
   },
   {
-    text: "I have hands-on experience with React, JavaScript, and Tailwind CSS to build scalable frontend applications, and I am expanding my backend skills with Node.js and Express to develop more complete solutions.",
+    text: "Alongside React and Next.js, I work with Tailwind CSS, Bootstrap and Material UI, and I use Node.js fundamentals when an interface needs to connect cleanly to backend services.",
     featured: false,
   },
 ];
@@ -137,8 +138,8 @@ export default function About() {
               <div className="about-status-text">
                 <span className="about-status-title">Currently building</span>
                 <span className="about-status-sub">
-                  Frontend Developer specializing in React, currently open to work
-                  and expanding into Full-Stack development with Node.js
+                  Frontend Developer specialising in React.js, Next.js and
+                  JavaScript, open to remote roles and product teams
                 </span>
               </div>
             </div>
