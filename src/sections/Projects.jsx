@@ -7,6 +7,17 @@ import "../styles/projects.css";
 const PROJECTS = [
   {
     id: "01",
+    title: "Caleb Anekwe Personal Portfolio",
+    description:
+      "A responsive React personal portfolio website for brand designer Caleb Anekwe, built to turn visitors into enquiries. It presents his brand identity work, featured projects, skills, experience and the brands he has worked with in a fast, accessible, SEO-ready structure, with a clear contact path on every screen size.",
+    tags: ["React", "Vite", "CSS3", "Responsive Design"],
+    accentColor: "#2563eb",
+    image: "/images/Caleb Anekwe Portfolio.png",
+    live: null,
+    github: "https://github.com/tessy-abiola/Caleb-Anekwe-Personal-Portfolio",
+  },
+  {
+    id: "02",
     title: "Frontend Portfolio",
     description:
       "A personal portfolio website built to showcase frontend projects and skills. Features smooth scroll animations, a dark premium UI, responsive layout, and modular React component architecture.",
@@ -17,7 +28,7 @@ const PROJECTS = [
     github: "https://github.com/tessy-abiola/portfolio-refined",
   },
   {
-    id: "02",
+    id: "03",
     title: "Weather App",
     description:
       "A weather application that fetches real-time data from a public API based on user-entered city names. Displays temperature, conditions, humidity, wind speed, and popular city shortcuts.",
@@ -28,7 +39,7 @@ const PROJECTS = [
     github: "https://github.com/tessy-abiola/weather-app.git",
   },
   {
-    id: "03",
+    id: "04",
     title: "React MUI Data Grid",
     description:
       "A data grid implementation built with React and Material UI. Demonstrates enterprise-level tabular data display with filtering, search, export, and column management using MUI's DataGrid component.",
@@ -39,7 +50,7 @@ const PROJECTS = [
     github: "https://github.com/tessy-abiola/React-MaterialUI-Data-Grid.git",
   },
   {
-    id: "04",
+    id: "05",
     title: "Bankist App",
     description:
       "A simulated banking UI featuring account login, transaction history, fund transfers, and loan requests. Built to practice DOM manipulation, array methods, and core JavaScript logic.",
@@ -50,7 +61,7 @@ const PROJECTS = [
     github: "https://github.com/tessy-abiola/Bankist---Tutorial.git",
   },
   {
-    id: "05",
+    id: "06",
     title: "Toast Notification System",
     description:
       "A reusable toast notification component built in React. Supports success, error, and warning types with auto-dismiss functionality and smooth entrance and exit animations.",
@@ -61,7 +72,7 @@ const PROJECTS = [
     github: "https://github.com/tessy-abiola/Toast-Notification-Bar.git",
   },
   {
-    id: "06",
+    id: "07",
     title: "To-Do App",
     description:
       "A task management application built with React. Users can add, complete, and delete tasks with state managed via React hooks. Focuses on clean component structure and practical state management.",
@@ -72,7 +83,7 @@ const PROJECTS = [
     github: "https://github.com/tessy-abiola/To-Do-App.git",
   },
   {
-    id: "07",
+    id: "08",
     title: "YouTube Page Clone",
     description:
       "A static frontend clone of the YouTube homepage layout. Recreates the navigation bar, video grid, sidebar, and responsive behaviour using only HTML and CSS — focused on layout precision.",
@@ -155,14 +166,16 @@ function ProjectCard({ project, delay = 0 }) {
 
         {/* Hover overlay with links */}
         <div className="project-img-overlay">
-          <a
-            href={project.live}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-overlay-btn"
-          >
-            Live ↗
-          </a>
+          {project.live && (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-overlay-btn"
+            >
+              Live ↗
+            </a>
+          )}
           <a
             href={project.github}
             target="_blank"
@@ -191,14 +204,16 @@ function ProjectCard({ project, delay = 0 }) {
 
         {/* Footer links */}
         <div className="project-card-footer">
-          <a
-            href={project.live}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-link project-link--live"
-          >
-            Live demo ↗
-          </a>
+          {project.live && (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link project-link--live"
+            >
+              Live demo ↗
+            </a>
+          )}
           <a
             href={project.github}
             target="_blank"
