@@ -13,7 +13,7 @@ const PROJECTS = [
     tags: ["React", "Vite", "CSS3", "Responsive Design"],
     accentColor: "#2563eb",
     image: "/images/Caleb Anekwe Portfolio.png",
-    live: null,
+    live: "https://caleb-anekwe.netlify.app/",
     github: "https://github.com/tessy-abiola/Caleb-Anekwe-Personal-Portfolio",
   },
   {
